@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand palette */
+  --color-cream: #faf6ef;
+  --color-cream-deep: #f3ecdf;
+  --color-ink: #232a35;
+  --color-ink-soft: #4b5563;
+  --color-navy: #2c3b56;
+  --color-navy-deep: #1c2740;
+  --color-mint: #dcefe6;
+  --color-mint-deep: #bfe2d2;
+  --color-sky: #e6eef6;
+  --color-sky-deep: #cfe1f0;
+  --color-wave: #7b9bb0;
+  --color-sand: #efe3cf;
+
+  --background: var(--color-cream);
+  --foreground: var(--color-ink);
+
+  --font-display: var(--font-fraunces);
+  --font-body: var(--font-inter);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-cream: var(--color-cream);
+  --color-cream-deep: var(--color-cream-deep);
+  --color-ink: var(--color-ink);
+  --color-ink-soft: var(--color-ink-soft);
+  --color-navy: var(--color-navy);
+  --color-navy-deep: var(--color-navy-deep);
+  --color-mint: var(--color-mint);
+  --color-mint-deep: var(--color-mint-deep);
+  --color-sky: var(--color-sky);
+  --color-sky-deep: var(--color-sky-deep);
+  --color-wave: var(--color-wave);
+  --color-sand: var(--color-sand);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+h1, h2, h3, h4,
+.font-display {
+  font-family: var(--font-display), serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-navy);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@keyframes wave-settle {
+  0% {
+    transform: scaleY(1);
+  }
+  100% {
+    transform: scaleY(0.5);
+  }
+}
+
+@keyframes drift {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-drift {
+  animation: drift 7s ease-in-out infinite;
+}
+
+.bar-settle {
+  transform-origin: center;
+  animation: wave-settle 2.4s ease-out forwards;
+}

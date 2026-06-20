@@ -1,0 +1,7 @@
+<svg width="140" height="40" viewBox="0 0 140 40" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nora">
+  <g>
+    <circle cx="16" cy="20" r="14" fill="#2C3B56"/>
+    <path d="M9 22c1.5-4 3-6 4.5-2s3 4 4.5 0 3-6 4.5-2" stroke="#DCEFE6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="38" y="27" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="600" fill="#232A35" letter-spacing="0.5">Nora</text>
+</svg>

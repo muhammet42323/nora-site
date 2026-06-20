@@ -1,0 +1,11 @@
+<svg width="200" height="56" viewBox="0 0 200 56" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Google Play">
+  <rect width="200" height="56" rx="14" fill="#1C2740"/>
+  <g transform="translate(18,14)">
+    <path d="M1 1 L1 27 L15 14 Z" fill="#FAF6EF"/>
+    <path d="M15 14 L1 1 L19 9 Z" fill="#7B9BB0"/>
+    <path d="M15 14 L1 27 L19 19 Z" fill="#DCEFE6"/>
+    <path d="M19 9 L23 11.5 L23 16.5 L19 19 L15 14 Z" fill="#EFA94A"/>
+  </g>
+  <text x="46" y="24" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="9" fill="#cfd6e4">YAKINDA</text>
+  <text x="46" y="40" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#FAF6EF">Google Play</text>
+</svg>
